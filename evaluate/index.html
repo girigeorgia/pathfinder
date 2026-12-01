@@ -78,11 +78,18 @@ table.cons td{padding:3px 4px;vertical-align:top}table.cons input,table.cons sel
 .done-box{text-align:center;padding:40px 10px}.done-box h3{font-size:24px;margin:0 0 8px;color:var(--v)}
 footer{background:var(--vd);color:#cfc6ee;font-size:13.5px;padding:26px 0}footer a{color:#fff}
 .hp{position:absolute;left:-9999px}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;position:relative;z-index:2}
+.top>.mail{justify-self:end}
+.top .switch{display:inline-flex;gap:4px;padding:5px;border-radius:999px;background:rgba(20,8,60,.38);border:1px solid rgba(255,255,255,.45);box-shadow:0 6px 22px rgba(0,0,0,.22)}
+.top .switch a{border:0;padding:10px 22px;border-radius:999px;font-size:15px;font-weight:700;letter-spacing:.01em;color:#fff;opacity:.85;white-space:nowrap;transition:background .15s,opacity .15s}
+.top .switch a:hover{opacity:1;background:rgba(255,255,255,.14)}
+.top .switch a.on{background:#fff;color:var(--vd);opacity:1;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+@media(max-width:720px){.top{grid-template-columns:1fr auto}.top .switch{grid-column:1/-1;grid-row:2;justify-self:center}.top .switch a{padding:9px 16px;font-size:14px}}
 </style>
 </head>
 <body>
 <header class="hero"><div class="wrap">
-  <div class="top"><a class="logo" href="https://www.giri.ge" target="_blank" rel="noopener"><img src="https://static.wixstatic.com/media/317b97_21b1c45e4fd342568d0f35898ce67e15~mv2.png/v1/fill/w_514,h_204,al_c,q_90/giri_logo.png" alt="GIRI, Georgian Institute for Research &amp; Innovation" width="126" height="50"></a><span><a href="https://pathfinder.giri.ge/">Proposal drafting</a> &nbsp; <a href="mailto:info@giri.ge">info@giri.ge</a></span></div>
+  <div class="top"><a class="logo" href="https://www.giri.ge" target="_blank" rel="noopener"><img src="https://static.wixstatic.com/media/317b97_21b1c45e4fd342568d0f35898ce67e15~mv2.png/v1/fill/w_514,h_204,al_c,q_90/giri_logo.png" alt="GIRI, Georgian Institute for Research &amp; Innovation" width="126" height="50"></a><nav class="switch" aria-label="Service"><a href="https://pathfinder.giri.ge/">Proposal drafting</a><a href="https://pathfinder.giri.ge/evaluate/" class="on" aria-current="page">Pre-evaluation</a></nav><a class="mail" href="mailto:info@giri.ge">info@giri.ge</a></div>
   <h1>See how evaluators would read your stage 1 Part B, before you submit.</h1>
   <p class="lead">Upload your finished Part B. You receive an independent pre-evaluation against the two stage 1 criteria, with scores, evaluator-style comments and a ranked list of what to fix.</p>
   <a class="cta" href="#order">Upload your Part B</a>
